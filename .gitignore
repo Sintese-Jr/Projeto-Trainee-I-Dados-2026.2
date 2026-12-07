@@ -1,3 +1,6 @@
 # Ignora todos os arquivos de dados brutos fornecidos
 /dados/raw/
 Train.csv
+
+# Ignora todos os arquivos de dados processados
+/dados/processado/*.csv
